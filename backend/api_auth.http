@@ -1,0 +1,9 @@
+###
+POST localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "email": "newuser@example.com",
+    "password": "securepassword",
+    "name": "New User"
+}
